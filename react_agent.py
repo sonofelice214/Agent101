@@ -10,8 +10,8 @@ from langchain_community.tools.tavily_search import TavilySearchResults
 from langchain_core.messages import SystemMessage, HumanMessage
 
 # ── API Keys ─────────────────────────────────────────────────
-NVIDIA_API_KEY = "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"
-TAVILY_API_KEY = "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"
+NVIDIA_API_KEY = "nvapi-YOUR-KEY-HERE"
+TAVILY_API_KEY = "tvly-YOUR-KEY-HERE"
 
 # ── Your Question ─────────────────────────────────────────────
 QUESTION = "What are the latest breakthroughs in quantum computing in 2025?"

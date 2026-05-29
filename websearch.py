@@ -1,3 +1,5 @@
+# !pip install -q langchain langchain-openai langchain-community langchain-core tavily-python
+
 import os
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import HumanMessage, SystemMessage

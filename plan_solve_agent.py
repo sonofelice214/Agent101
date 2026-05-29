@@ -8,7 +8,7 @@ from langchain_openai import ChatOpenAI
 from langchain_core.messages import SystemMessage, HumanMessage
 
 # ── API Keys ─────────────────────────────────────────────────
-NVIDIA_API_KEY = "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"
+NVIDIA_API_KEY = "YOUR KEY HERE"
 
 # ── Your Question ─────────────────────────────────────────────
 # Pick any one question below (uncomment it) or write your own:
